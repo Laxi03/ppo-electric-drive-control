@@ -5,6 +5,7 @@ title: "RLlib Drive Control: DC and PMSM Simulation"
 authors:
   - family-names: Kun
     given-names: László Ákos
+    orcid: "https://orcid.org/0009-0005-7903-3810"
 version: 0.1.0
 license: MIT
 repository-code: "https://github.com/Laxi03/ppo-electric-drive-control"

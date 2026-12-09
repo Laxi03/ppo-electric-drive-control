@@ -16,6 +16,32 @@ The learned controller produces a continuous current reference. A shared inner P
 
 [DC_PMSM_simulation](https://github.com/Laxi03/DC_PMSM_simulation) contains the previous semester’s TD3 research. This repository is a separate study focused on PPO and the effect of adding ICM.
 
+## Why this project exists
+
+The goal is to offer an inspectable Python workflow for studying whether PPO and intrinsic curiosity help electric-drive control, without requiring MATLAB/Simulink. Students and researchers can reproduce classical baselines and extend the simulation experiments. This is an early-stage research codebase; it does not claim established community adoption.
+
+## Evidence and next steps
+
+The source includes training and evaluation workflows; the one-iteration examples are smoke tests. Historical thesis checkpoints mentioned in the usage guide are not distributed with the source. These examples do not establish that PPO or ICM outperforms PI/FOC. See the [benchmark protocol](docs/benchmarking.md) for reporting requirements and the [research roadmap](docs/roadmap.md) for planned work.
+
+## Historical quantitative results
+
+Values from Table 5.1, printed page 17 (PDF page 22), of the [2026 BME VIK TDK paper](https://github.com/Laxi03/laxi03.github.io/blob/d52ac30dee3ffd8c8aba5ecb1e0a27c28e51989b/public/pdf/tdk-vik-2026.pdf). Nominal DC speed tracking, eight-second mixed reference, evaluation seed 501; PPO and ICM use selected checkpoints trained with seed 123 for 1000 iterations. All three outer controllers share the inner current regulator in the reported study.
+
+| Controller | Speed MAE [rad/s] | Speed RMSE [rad/s] | RMS armature current [A] | Peak armature current [A] |
+| --- | ---: | ---: | ---: | ---: |
+| PPO | 9.878 | 48.706 | 0.6590 | 3.7514 |
+| PPO + ICM | 10.397 | 49.548 | 0.6607 | 3.7507 |
+| PI | 7.703 | 49.096 | 0.6712 | 3.7882 |
+
+These are historical paper results, not a fresh run of the current package. PI has lower MAE; PPO has slightly lower RMSE and RMS current. One training seed and one evaluation profile do not establish general PPO or ICM benefit. See [provenance and limitations](docs/results.md).
+
+## Related research
+
+- Kun László Ákos, [Reinforcement learning for electric-drive speed control](https://github.com/Laxi03/laxi03.github.io/blob/d52ac30dee3ffd8c8aba5ecb1e0a27c28e51989b/public/pdf/tdk-vik-2026.pdf), BME VIK TDK, 2026.
+- Author: [ORCID 0009-0005-7903-3810](https://orcid.org/0009-0005-7903-3810).
+- [Release and DOI checklist](docs/releasing.md).
+
 ## Quick start
 
 Use Python 3.12. From the repository directory on macOS or Linux:
