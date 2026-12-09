@@ -1,5 +1,7 @@
 # RLlib Drive Control
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025525.svg)](https://doi.org/10.5281/zenodo.25025525)
+
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-blue)](pyproject.toml)
 [![NumPy required](https://img.shields.io/badge/NumPy-required-blue)](pyproject.toml)
 [![Matplotlib required](https://img.shields.io/badge/Matplotlib-required-blue)](pyproject.toml)
@@ -35,6 +37,10 @@ Values from Table 5.1, printed page 17 (PDF page 22), of the [2026 BME VIK TDK p
 | PI | 7.703 | 49.096 | 0.6712 | 3.7882 |
 
 These are historical paper results, not a fresh run of the current package. PI has lower MAE; PPO has slightly lower RMSE and RMS current. One training seed and one evaluation profile do not establish general PPO or ICM benefit. See [provenance and limitations](docs/results.md).
+
+## Cite the software
+
+The [v0.1.0 source release](https://doi.org/10.5281/zenodo.25025525) is archived on Zenodo. Cite this version for experiments based on it, and record the source revision and configuration. The [all-version DOI](https://doi.org/10.5281/zenodo.25025524) identifies the software across releases. Citation metadata is in [CITATION.cff](CITATION.cff).
 
 ## Related research
 

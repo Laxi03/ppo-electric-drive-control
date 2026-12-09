@@ -1,8 +1,14 @@
 # Release and DOI checklist
 
-The package metadata currently declares version 0.1.0. This document is a
-publication procedure; it does not mean a tag, GitHub release or Zenodo DOI
-already exists.
+Version 0.1.0 was released on 2026-12-09 and archived on Zenodo.
+
+- [GitHub release](https://github.com/Laxi03/ppo-electric-drive-control/releases/tag/v0.1.0)
+- [Version DOI: 10.5281/zenodo.25025525](https://doi.org/10.5281/zenodo.25025525)
+- [All-version DOI: 10.5281/zenodo.25025524](https://doi.org/10.5281/zenodo.25025524)
+
+The checklist below applies to future releases. The v0.1.0 archive contains
+the tested source at the release tag; later DOI documentation commits on main
+do not change that archived source.
 
 ## Prepare a source release
 
